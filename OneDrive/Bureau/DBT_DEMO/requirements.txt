@@ -1,0 +1,6 @@
+dbt-core
+dbt-mysql
+sqlalchemy
+sqlalchemy-utils
+pymysql
+pandas
